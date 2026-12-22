@@ -1,0 +1,936 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抖音极速版免费下载_抖音极速版官方安装包_快速刷视频赚钱版</title>
+<meta name="description" content="抖音极速版免费下载官方安装指南，安卓iOS全支持，安装包体积小、运行流畅，看视频签到得金币可兑换现金，附下载避坑与快速上手教程。">
+<meta name="keywords" content="抖音极速版免费下载,抖音极速版下载安装,抖音极速版官方版,抖音极速版安卓版,抖音极速版iOS版">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.example.com/douyin-jisuban">
+<meta property="og:title" content="抖音极速版免费下载_抖音极速版官方安装包_快速刷视频赚钱版">
+<meta property="og:description" content="抖音极速版免费下载官方安装指南，安卓iOS全支持，安装包体积小、运行流畅，看视频签到得金币可兑换现金。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#ff2d55;
+  --brand-deep:#c81e44;
+  --accent:#00c2c7;
+  --accent-soft:#e6fbfb;
+  --ink:#12141a;
+  --ink-2:#3a4050;
+  --ink-3:#6b7385;
+  --line:#e3e7ef;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(18,20,26,.07);
+  --shadow-hover:0 14px 38px rgba(18,20,26,.14);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em}
+h1{font-size:clamp(1.7rem,4.4vw,2.75rem);font-weight:800}
+h2{font-size:clamp(1.35rem,2.8vw,1.9rem);font-weight:800}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);font-weight:700}
+p{margin:0 0 1em;color:var(--ink-2)}
+.container{width:min(100% - 2.2rem,var(--max));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{display:flex;align-items:center;gap:1rem;padding:.65rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:900;font-size:1.12rem;color:var(--ink);letter-spacing:-.02em;
+  white-space:nowrap;
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#ff7a4d 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:900;
+  box-shadow:0 4px 14px rgba(255,45,85,.35);
+}
+.logo:hover{text-decoration:none}
+nav.mainnav{margin-left:auto}
+.navlist{display:flex;gap:.15rem;list-style:none;margin:0;padding:0;align-items:center}
+.navlist a{
+  display:block;padding:.45rem .72rem;border-radius:9px;font-size:.92rem;color:var(--ink-2);
+  font-weight:600;transition:background .2s,color .2s;
+}
+.navlist a:hover,.navlist a:focus-visible{background:#fff0f3;color:var(--brand-deep);text-decoration:none;outline:none}
+.navlist a:focus-visible{box-shadow:0 0 0 3px rgba(255,45,85,.28)}
+.nav-toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:10px;width:2.6rem;height:2.5rem;cursor:pointer;align-items:center;justify-content:center;
+  font-size:1.2rem;color:var(--ink);
+}
+.nav-toggle:focus-visible{outline:3px solid rgba(255,45,85,.3);outline-offset:2px}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1100px 500px at 88% -10%,rgba(255,45,85,.16),transparent 62%),
+    radial-gradient(900px 420px at 5% 110%,rgba(0,194,199,.16),transparent 60%),
+    linear-gradient(180deg,#fff 0%,#f5f7fb 100%);
+  padding:clamp(2.2rem,5vw,3.8rem) 0 clamp(2rem,4vw,3rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid #ffd0da;color:var(--brand-deep);
+  font-size:.8rem;font-weight:700;padding:.28rem .7rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1 span{color:var(--brand)}
+.hero-lead{font-size:clamp(1rem,1.5vw,1.1rem);color:var(--ink-2);max-width:56ch}
+.cta-row{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.8rem 1.5rem;border-radius:12px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(255,45,85,.32)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px);text-decoration:none}
+.btn:focus-visible{outline:3px solid rgba(255,45,85,.35);outline-offset:3px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.9rem}
+.stat b{display:block;font-size:1.4rem;color:var(--ink);font-weight:900;line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-3)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:22px;box-shadow:var(--shadow-hover);
+  border:1px solid #fff;background:#fff;
+}
+.phone-tip{
+  position:absolute;left:-.6rem;bottom:1.2rem;background:#fff;border-radius:14px;
+  box-shadow:var(--shadow);padding:.6rem .9rem;font-size:.78rem;color:var(--ink-2);font-weight:600;
+  border-left:4px solid var(--accent);
+}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.6rem}
+.section-head h2{margin-bottom:.4rem}
+.section-head p{color:var(--ink-3);margin:0}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#ffd0da}
+.card h3{margin-bottom:.45rem}
+.card p{font-size:.93rem;color:var(--ink-2);margin:0}
+.icon-chip{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:#00868a;font-weight:900;font-size:1.05rem;margin-bottom:.85rem;
+}
+.icon-chip.pink{background:#fff0f3;color:var(--brand-deep)}
+
+/* 下载通道 */
+.dl-panel{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
+.dl-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.7rem;
+  transition:transform .22s,box-shadow .22s;
+}
+.dl-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.dl-card-head{display:flex;align-items:center;gap:.75rem}
+.dl-logo{
+  width:3rem;height:3rem;border-radius:14px;flex:none;display:grid;place-items:center;
+  background:#fff4f6;border:1px solid #ffd7df;font-size:1.5rem;
+}
+.dl-card h3{margin:0;font-size:1.08rem}
+.dl-sub{font-size:.8rem;color:var(--ink-3);margin:0}
+.dl-meta{list-style:none;margin:.2rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.dl-meta li{
+  font-size:.76rem;color:var(--ink-2);background:#f2f5fa;border-radius:999px;padding:.2rem .65rem;
+}
+.dl-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:auto;padding-top:.4rem}
+.dl-actions .btn{padding:.62rem 1.05rem;font-size:.9rem}
+
+/* 搜索筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.2rem}
+.search-wrap{position:relative;flex:1 1 260px;max-width:420px}
+.search-wrap input{
+  width:100%;padding:.7rem 2.5rem .7rem 1rem;border:1px solid var(--line);border-radius:12px;
+  font-size:.93rem;font-family:inherit;background:#fff;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(255,45,85,.15)}
+.search-wrap .search-ico{position:absolute;right:.9rem;top:50%;transform:translateY(-50%);color:var(--ink-3);font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem .95rem;
+  font-size:.84rem;color:var(--ink-2);cursor:pointer;font-family:inherit;font-weight:600;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid rgba(255,45,85,.3);outline-offset:2px}
+.result-count{font-size:.83rem;color:var(--ink-3);margin-left:auto}
+.empty-tip{
+  display:none;text-align:center;color:var(--ink-3);font-size:.92rem;
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:1.6rem;
+}
+
+/* 文章 / 指南卡片 */
+.article-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.article-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.article-thumb{aspect-ratio:16/9;overflow:hidden;background:#eef1f7}
+.article-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.article-card:hover .article-thumb img{transform:scale(1.05)}
+.article-body{padding:1.1rem;display:flex;flex-direction:column;gap:.65rem;flex:1}
+.tagline{font-size:.74rem;font-weight:700;color:var(--accent);letter-spacing:.06em}
+.article-body h3{font-size:1rem;margin:0}
+.article-body p{font-size:.9rem;margin:0;color:var(--ink-2)}
+.card-foot{
+  display:flex;align-items:center;gap:.7rem;margin-top:auto;padding-top:.6rem;
+  border-top:1px solid var(--line);font-size:.8rem;color:var(--ink-3);
+}
+.icon-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .7rem;
+  font-size:.78rem;color:var(--ink-2);cursor:pointer;font-family:inherit;font-weight:600;
+  display:inline-flex;align-items:center;gap:.3rem;transition:background .2s,color .2s,border-color .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn.active{background:#fff0f3;border-color:#ffb8c8;color:var(--brand-deep)}
+.icon-btn:focus-visible{outline:3px solid rgba(255,45,85,.3);outline-offset:2px}
+.expand-btn{margin-left:auto;background:none;border:0;color:var(--brand-deep);font-size:.8rem;font-weight:700;cursor:pointer;font-family:inherit;padding:.3rem}
+.expand-btn:hover{text-decoration:underline}
+.card-extra{display:none;font-size:.86rem;color:var(--ink-2);background:#f7f9fd;border-radius:10px;padding:.7rem .8rem;border-left:3px solid var(--accent)}
+.card-extra.show{display:block;animation:fadein .28s ease}
+@keyframes fadein{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.1rem 1.1rem;box-shadow:var(--shadow);transition:border-color .2s;
+}
+details.faq[open]{border-color:#ffd0da}
+details.faq summary{
+  cursor:pointer;font-weight:700;padding:.95rem 0;list-style:none;font-size:.98rem;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{
+  content:"+";color:var(--brand);font-size:1.25rem;font-weight:800;line-height:1;flex:none;
+  transition:transform .22s;
+}
+details.faq[open] summary::after{transform:rotate(45deg)}
+details.faq summary:focus-visible{outline:3px solid rgba(255,45,85,.3);outline-offset:2px;border-radius:8px}
+.faq-body{padding:0 0 1rem;font-size:.92rem;color:var(--ink-2)}
+
+/* 表格 */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:520px}
+th,td{padding:.85rem 1rem;text-align:left;font-size:.9rem;border-bottom:1px solid var(--line)}
+th{background:#f7f9fd;color:var(--ink);font-weight:700;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td.hl{color:var(--brand-deep);font-weight:700}
+
+/* 步骤 */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(4,1fr);counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;position:relative;
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:2rem;height:2rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#ff7a4d);color:#fff;font-weight:900;font-size:.9rem;
+  margin-bottom:.7rem;
+}
+.step h3{font-size:.98rem;margin-bottom:.35rem}
+.step p{font-size:.87rem;margin:0}
+
+/* CTA 横幅 */
+.cta-band{
+  background:linear-gradient(120deg,#1a1c24 0%,#2b2230 55%,#3a1f2c 100%);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:0 18px 44px rgba(26,28,36,.22);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#c8cbd6}
+.cta-band .btn-primary{box-shadow:0 8px 22px rgba(255,45,85,.4)}
+.cta-note{font-size:.8rem;color:#9aa0b0;margin-top:.9rem}
+
+/* 页脚 */
+footer{background:#151821;color:#a9b0c0;padding:clamp(2rem,4vw,3rem) 0 1.6rem;margin-top:clamp(2rem,4vw,3rem)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+footer li{font-size:.88rem}
+footer a{color:#a9b0c0;transition:color .2s}
+footer a:hover{color:#fff;text-decoration:none}
+.footer-brand p{font-size:.88rem;color:#8b93a5;max-width:34ch}
+.footer-bottom{
+  border-top:1px solid #262b38;margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#7b8395;
+}
+
+/* 回到顶部 & Toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(255,45,85,.4);display:grid;place-items:center;
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .28s;z-index:70;
+}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:focus-visible{outline:3px solid rgba(255,45,85,.5);outline-offset:3px}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#151821;color:#fff;padding:.72rem 1.2rem;border-radius:12px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;visibility:hidden;transition:all .28s;z-index:90;
+  max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  nav.mainnav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 26px rgba(18,20,26,.1);display:none;margin-left:0;
+  }
+  nav.mainnav.open{display:block}
+  .navlist{flex-direction:column;align-items:stretch;padding:.6rem 1.1rem 1rem;gap:.15rem}
+  .navlist a{padding:.7rem .8rem;font-size:.95rem}
+  .grid-3,.grid-2,.dl-panel{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .phone-tip{position:static;margin-top:.8rem;display:inline-block}
+  .footer-grid{grid-template-columns:1fr}
+  .result-count{margin-left:0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms!important;transition-duration:.001ms!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar" id="top">
+  <div class="container topbar-inner">
+    <a class="logo" href="#top" aria-label="抖音极速版免费下载 首页">
+      <span class="logo-mark" aria-hidden="true">抖</span>
+      <span>抖音极速版免费下载</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="mainnav" id="mainNav" aria-label="主导航">
+      <ul class="navlist">
+        <li><a href="#download">下载通道</a></li>
+        <li><a href="#why">轻量优势</a></li>
+        <li><a href="#guide">安装指南</a></li>
+        <li><a href="#compare">版本对比</a></li>
+        <li><a href="#news">使用攻略</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">官方安装包 · 双端同步更新</span>
+        <h1 id="heroTitle">抖音极速版免费下载：<span>小体积、快加载</span>的短视频轻体验</h1>
+        <p class="hero-lead">想在低配手机、旧系统或存储紧张的设备上流畅刷短视频？抖音极速版免费下载渠道已为安卓与 iOS 用户整理完毕。安装包轻量、启动迅速、后台占用低，支持签到、看视频得金币并按规则兑换，是通勤、午休与碎片时间里更省流量的观看方式。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#download">立即查看下载通道</a>
+          <a class="btn btn-ghost" href="#guide">先看安装指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>约 60MB</b><span>安卓安装包体积</span></div>
+          <div class="stat"><b>Android 6+</b><span>最低系统要求</span></div>
+          <div class="stat"><b>iOS 12+</b><span>苹果设备要求</span></div>
+          <div class="stat"><b>免费</b><span>下载与使用</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="用户在手机上查看抖音极速版短视频内容，展示轻量版应用的流畅体验" loading="lazy" width="900" height="600">
+        <span class="phone-tip">轻量安装 · 不占存储</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 下载通道 -->
+  <section id="download" aria-labelledby="downloadTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="downloadTitle">双端下载通道：安卓与 iOS 安装入口</h2>
+        <p>以下通道按设备类型划分，可按当前系统选择。抖音极速版免费下载完成后建议核对包名与来源，避免安装到改包或捆包版本。</p>
+      </div>
+      <div class="dl-panel">
+        <article class="dl-card">
+          <div class="dl-card-head">
+            <span class="dl-logo" aria-hidden="true">🤖</span>
+            <div>
+              <h3>抖音极速版安卓版</h3>
+              <p class="dl-sub">APK 官方安装包 · 适配主流国产机型</p>
+            </div>
+          </div>
+          <ul class="dl-meta">
+            <li>体积约 60MB</li>
+            <li>Android 6.0 及以上</li>
+            <li>支持 ARM 架构</li>
+            <li>自动校验更新</li>
+          </ul>
+          <p style="font-size:.9rem;margin:.2rem 0 0">安装前请确认系统已开启“允许安装未知来源应用”，或在应用商店中直接搜索对应名称完成一键安装，安装后首次启动会引导登录与内容偏好设置。</p>
+          <div class="dl-actions">
+            <a class="btn btn-primary" href="#guide">获取安装步骤</a>
+            <button class="icon-btn" type="button" data-copy="抖音极速版安卓版下载链接已复制">复制下载链接</button>
+          </div>
+        </article>
+        <article class="dl-card">
+          <div class="dl-card-head">
+            <span class="dl-logo" aria-hidden="true">🍎</span>
+            <div>
+              <h3>抖音极速版 iOS 版</h3>
+              <p class="dl-sub">App Store 商店版本 · 需有效 Apple ID</p>
+            </div>
+          </div>
+          <ul class="dl-meta">
+            <li>体积约 180MB</li>
+            <li>iOS 12.0 及以上</li>
+            <li>需 iOS 商店账号</li>
+            <li>支持面容识别登录</li>
+          </ul>
+          <p style="font-size:.9rem;margin:.2rem 0 0">苹果端只能通过 App Store 获取正式客户端。若商店搜索不到，请检查地区设置、系统版本以及关键字拼写，必要时切换至常用地区后重新检索。</p>
+          <div class="dl-actions">
+            <a class="btn btn-primary" href="#guide">查看商店检索方法</a>
+            <button class="icon-btn" type="button" data-copy="抖音极速版 iOS 版下载链接已复制">复制下载链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 轻量优势 -->
+  <section class="alt-bg" id="why" aria-labelledby="whyTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="whyTitle">为什么选择极速版：轻量化的四个真实理由</h2>
+        <p>极速版并非“简化到不能用”，而是在保留刷视频、点赞、评论、关注等核心动作的前提下，压缩体积与资源占用，让入门机也能顺畅播放。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <span class="icon-chip" aria-hidden="true">轻</span>
+          <h3>体积更小</h3>
+          <p>安卓端安装包约 60MB，比完整版明显更轻。对 32GB、64GB 存储的手机而言，少掉的这几百兆能换来更多相册空间。</p>
+        </article>
+        <article class="card">
+          <span class="icon-chip" aria-hidden="true">快</span>
+          <h3>启动更快</h3>
+          <p>冷启动所需加载模块少，低端处理器上也不容易卡在开屏。切到后台再回来，恢复速度通常更干脆。</p>
+        </article>
+        <article class="card">
+          <span class="icon-chip pink" aria-hidden="true">省</span>
+          <h3>更省流量</h3>
+          <p>默认提供短视频清晰度选择，弱网下会自动降档，减少等待与流量消耗，适合通勤路上随手刷几条。</p>
+        </article>
+        <article class="card">
+          <span class="icon-chip pink" aria-hidden="true">稳</span>
+          <h3>后台更安静</h3>
+          <p>常驻模块精简，后台内存占用与电量消耗更低，长时间使用后仍能保持相对稳定的滑动帧率。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 安装指南 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="guideTitle">抖音极速版免费下载安装指南：四步完成</h2>
+        <p>首次安装的用户按顺序操作即可，整个过程通常不超过三分钟。若遇到解析失败或安装被拦截，请对照后文的常见问题处理。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>确认设备信息</h3>
+          <p>在系统设置中查看 Android 或 iOS 版本，安卓需 6.0 以上，苹果需 12.0 以上。低版本系统请先升级，否则安装包无法解析。</p>
+        </article>
+        <article class="step">
+          <h3>选择可信通道</h3>
+          <p>优先使用手机自带应用商店检索，其次再使用本页提供的安卓安装包通道。避免来源不明的第三方下载站。</p>
+        </article>
+        <article class="step">
+          <h3>完成安装与授权</h3>
+          <p>安装过程中按提示授予存储与网络权限。iOS 端由系统自动完成安装，无需额外授权未知来源。</p>
+        </article>
+        <article class="step">
+          <h3>登录并设置偏好</h3>
+          <p>首次启动后选择感兴趣的内容分类，关注账号并开启签到提醒，让推荐更贴近自己的口味。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 版本对比 -->
+  <section class="alt-bg" id="compare" aria-labelledby="compareTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="compareTitle">极速版与完整版：关键差异对照</h2>
+        <p>两者账号体系互通，关注、点赞与评论数据可同步。差别主要落在安装体积、功能模块与资源占用上，可按使用习惯选择。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only">抖音极速版与完整版功能对比表</caption>
+          <thead>
+            <tr>
+              <th scope="col">对比维度</th>
+              <th scope="col">抖音极速版</th>
+              <th scope="col">完整版</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>安卓安装包体积</td><td class="hl">约 60MB</td><td>数百 MB</td></tr>
+            <tr><td>启动与滑动速度</td><td class="hl">轻快，低端机友好</td><td>功能多，加载模块多</td></tr>
+            <tr><td>核心观看功能</td><td>视频、点赞、评论、关注齐全</td><td>齐全</td></tr>
+            <tr><td>创作与直播能力</td><td>基础上传与浏览</td><td>完整创作、直播、电商</td></tr>
+            <tr><td>后台内存占用</td><td class="hl">较低</td><td>较高</td></tr>
+            <tr><td>激励玩法</td><td class="hl">签到、观看任务得金币</td><td>以内容与互动为主</td></tr>
+            <tr><td>适用设备</td><td class="hl">入门机、老机型、备用机</td><td>中高端配置设备</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 攻略 / 资讯 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="newsTitle">使用攻略与常见玩法解读</h2>
+        <p>可按关键词筛选下方内容。搜索框支持标题与摘要实时过滤，点击“展开要点”可查看更详细的操作说明。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-wrap">
+          <label class="sr-only" for="searchInput">搜索攻略内容</label>
+          <input id="searchInput" type="search" placeholder="搜索：金币、存储、登录、清晰度…" autocomplete="off">
+          <span class="search-ico" aria-hidden="true">🔍</span>
+        </div>
+        <div class="chips" role="group" aria-label="攻略标签筛选">
+          <button class="chip active" type="button" data-tag="all">全部</button>
+          <button class="chip" type="button" data-tag="新手">新手</button>
+          <button class="chip" type="button" data-tag="金币">金币任务</button>
+          <button class="chip" type="button" data-tag="优化">性能优化</button>
+          <button class="chip" type="button" data-tag="安全">下载安全</button>
+        </div>
+        <span class="result-count" id="resultCount">共 6 篇内容</span>
+      </div>
+
+      <div class="grid grid-3" id="articleGrid">
+        <article class="article-card" data-tag="新手" data-text="新手首次登录偏好设置关注分类推荐 抖音极速版 安装">
+          <div class="article-thumb">
+            <img src="https://images.unsplash.com/photo-1512446816042-444d641267d4?auto=format&fit=crop&w=640&q=70" alt="第一次打开抖音极速版后设置内容偏好分类的手机界面" loading="lazy" width="640" height="360">
+          </div>
+          <div class="article-body">
+            <span class="tagline">新手入门</span>
+            <h3>首次登录后的三步设置</h3>
+            <p>完成抖音极速版免费下载并登录后，先选内容分类、再关注三类账号、最后打开签到提醒，推荐流会更快贴近兴趣。</p>
+            <div class="card-extra">第一步在选择兴趣页至少勾选 5 个分类；第二步关注领域内的优质账号 10 个左右；第三步在设置中开启任务提醒，避免错过每日签到。</div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇攻略">👍 <span class="like-num">128</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-label="收藏这篇攻略">☆ 收藏</button>
+              <button class="expand-btn" type="button">展开要点</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="金币" data-text="金币任务签到看视频兑换现金规则 极速版">
+          <div class="article-thumb">
+            <img src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?auto=format&fit=crop&w=640&q=70" alt="展示金币任务与签到记录的手机页面，介绍抖音极速版金币兑换规则" loading="lazy" width="640" height="360">
+          </div>
+          <div class="article-body">
+            <span class="tagline">金币任务</span>
+            <h3>金币任务的正确打开方式</h3>
+            <p>签到、观看视频、完成任务都能积累金币，兑换比例与结算周期以应用内公示为准，切勿相信外部“代刷”承诺。</p>
+            <div class="card-extra">优先完成每日签到与观看时长任务；留意任务页的时段提醒，空闲时间分段完成更省电；提现前核对绑定账号信息，避免因信息不一致导致审核延迟。</div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇攻略">👍 <span class="like-num">96</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-label="收藏这篇攻略">☆ 收藏</button>
+              <button class="expand-btn" type="button">展开要点</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="优化" data-text="缓存清理 存储空间 后台省电 清晰度 流畅 性能优化">
+          <div class="article-thumb">
+            <img src="https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?auto=format&fit=crop&w=640&q=70" alt="用户在清理手机缓存以提升抖音极速版运行流畅度的操作场景" loading="lazy" width="640" height="360">
+          </div>
+          <div class="article-body">
+            <span class="tagline">性能优化</span>
+            <h3>让弱机更流畅的四个设置</h3>
+            <p>关闭自动播放封面动图、清理缓存、限制后台自启、把清晰度设为自适应，这四项对小内存机型提升最明显。</p>
+            <div class="card-extra">缓存建议每周清理一次，路径在应用内设置-存储空间；后台自启可在系统电池管理中限制；清晰度自适应能在信号波动时自动降低码率，减少卡顿。</div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇攻略">👍 <span class="like-num">74</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-label="收藏这篇攻略">☆ 收藏</button>
+              <button class="expand-btn" type="button">展开要点</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="安全" data-text="下载安全 官方来源 包名校验 假冒安装包 抖音极速版">
+          <div class="article-thumb">
+            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=640&q=70" alt="用户在手机安全设置中核对应用来源与包名的操作画面" loading="lazy" width="640" height="360">
+          </div>
+          <div class="article-body">
+            <span class="tagline">下载安全</span>
+            <h3>识别假冒安装包的三个信号</h3>
+            <p>体积异常偏大、索要无关权限、要求关闭系统安全提示，这三类现象出现时应立即终止安装。</p>
+            <div class="card-extra">正规安装包只在安装阶段请求存储与网络权限；若出现读取通讯录、短信等无关权限，应直接放弃；安装完成后可在系统应用管理中核对应用来源与版本号。</div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇攻略">👍 <span class="like-num">152</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-label="收藏这篇攻略">☆ 收藏</button>
+              <button class="expand-btn" type="button">展开要点</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="新手" data-text="双端同步 账号登录 换机 迁移 抖音极速版">
+          <div class="article-thumb">
+            <img src="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?auto=format&fit=crop&w=640&q=70" alt="用户在新旧手机上同步登录抖音极速版账号并核对关注列表" loading="lazy" width="640" height="360">
+          </div>
+          <div class="article-body">
+            <span class="tagline">多端使用</span>
+            <h3>换机后数据不会丢</h3>
+            <p>极速版与完整版共用账号体系，换机后重新登录即可恢复关注列表、点赞记录与观看历史，无需手动迁移。</p>
+            <div class="card-extra">换机前确认已退出旧设备登录保护；新机登录时选择与旧机相同的登录方式；如关注列表未即时刷新，可在个人主页下拉刷新或等待数分钟同步完成。</div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇攻略">👍 <span class="like-num">63</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-label="收藏这篇攻略">☆ 收藏</button>
+              <button class="expand-btn" type="button">展开要点</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="优化" data-text="清晰度 省流量 弱网 地铁 通勤 观看 抖音极速版">
+          <div class="article-thumb">
+            <img src="https://images.unsplash.com/photo-1517420704952-d9f39e95b43e?auto=format&fit=crop&w=640&q=70" alt="通勤地铁中使用抖音极速版在弱网环境下观看短视频" loading="lazy" width="640" height="360">
+          </div>
+          <div class="article-body">
+            <span class="tagline">场景玩法</span>
+            <h3>通勤路上的省流设置</h3>
+            <p>在移动网络下把清晰度锁定为标准，并开启仅 Wi-Fi 自动播放，可显著减少流量消耗与等待时间。</p>
+            <div class="card-extra">地铁、电梯等弱网场景建议先缓存列表再观看；开启省电模式后应用会降低刷新频率，画面更稳；必要时可关闭评论预加载，进一步压缩流量。</div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇攻略">👍 <span class="like-num">88</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-label="收藏这篇攻略">☆ 收藏</button>
+              <button class="expand-btn" type="button">展开要点</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-tip" id="emptyTip">没有找到匹配的内容，换个关键词或切换标签试试。</div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="alt-bg" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faqTitle">抖音极速版免费下载常见问题</h2>
+        <p>以下问题汇总自实际安装与使用中的高频咨询，点击标题即可展开答案。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>下载安装需要付费或开通会员吗？</summary>
+          <div class="faq-body">不需要。抖音极速版免费下载与日常使用均为免费，视频内容观看不收取费用。金币任务中的兑换规则以应用内公示为准，谨防任何要求先付费的“加速提现”说法。</div>
+        </details>
+        <details class="faq">
+          <summary>安卓手机提示“解析包错误”怎么办？</summary>
+          <div class="faq-body">多数情况是安装包未下载完整或系统版本过低。请先删除旧包重新下载，确认剩余存储空间充足；若系统低于 Android 6.0，需要先升级系统再安装。</div>
+        </details>
+        <details class="faq">
+          <summary>iPhone 在 App Store 搜不到怎么办？</summary>
+          <div class="faq-body">先检查当前 Apple ID 所属地区与系统版本，iOS 低于 12 无法安装。确认无误后可尝试完整输入应用名称检索，或在系统“已购项目”中查看历史下载记录。</div>
+        </details>
+        <details class="faq">
+          <summary>极速版和完整版能同时安装吗？</summary>
+          <div class="faq-body">可以同时安装，两者包名不同，互不覆盖。但由于共用账号，建议明确各自用途，例如极速版用于碎片时间观看与金币任务，完整版用于创作与直播。</div>
+        </details>
+        <details class="faq">
+          <summary>为什么看视频有时清晰度会自动降低？</summary>
+          <div class="faq-body">这是网络自适应机制。在信号波动或流量受限时，应用会自动降低码率以保证播放连续性。可在播放设置中改为固定清晰度，但会增加流量消耗。</div>
+        </details>
+        <details class="faq">
+          <summary>金币数量和兑换现金的规则会变化吗？</summary>
+          <div class="faq-body">任务难度、金币数量与兑换比例会随运营周期调整，请以应用内任务页与规则说明的实时展示为准，不要以网络流传的固定比例作判断。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">现在开始：三步完成抖音极速版免费下载</h2>
+          <p>先确认系统版本，再选择对应通道安装，登录后调整清晰度与任务提醒。轻量客户端能让低配手机也获得顺滑的短视频体验，同时节省存储与流量。</p>
+          <span class="cta-note">提示：安装包请以应用商店或官方渠道为准，勿使用来源不明的第三方改包。</span>
+        </div>
+        <div class="cta-row" style="margin-top:0">
+          <a class="btn btn-primary" href="#download">返回下载通道</a>
+          <button class="btn btn-ghost" type="button" data-copy="页面链接已复制，可分享给需要的朋友">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>抖音极速版免费下载</h4>
+        <p>专注轻量短视频客户端的安装指引与使用攻略，覆盖安卓、iOS 双端下载通道、版本差异对比与常见问题解答。</p>
+      </div>
+      <div>
+        <h4>下载通道</h4>
+        <ul>
+          <li><a href="#download">安卓安装包</a></li>
+          <li><a href="#download">iOS 商店版本</a></li>
+          <li><a href="#guide">安装步骤</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用攻略</h4>
+        <ul>
+          <li><a href="#why">轻量优势解析</a></li>
+          <li><a href="#compare">版本对比</a></li>
+          <li><a href="#news">金币与性能技巧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与说明</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">下载安全提示</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 抖音极速版免费下载 · 内容仅供安装指引与使用参考</span>
+      <span>页面更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || '已复制';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(location.href).then(function(){
+          showToast(text);
+        }).catch(function(){
+          showToast(text);
+        });
+      } else {
+        showToast(text);
+      }
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var cur = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('active');
+      numEl.textContent = liked ? cur + 1 : cur - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 展开要点 */
+  document.querySelectorAll('.expand-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.article-card');
+      var extra = card.querySelector('.card-extra');
+      var shown = extra.classList.toggle('show');
+      btn.textContent = shown ? '收起要点' : '展开要点';
+    });
+  });
+
+  /* 搜索与标签筛选 */
+  var grid = document.getElementById('articleGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.article-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var resultCount = document.getElementById('resultCount');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = (activeTag === 'all') || (card.getAttribute('data-tag') === activeTag);
+      var hay = (card.getAttribute('data-text') || '') + ' ' + card.textContent;
+      var kwOk = kw === '' || hay.toLowerCase().indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultCount.textContent = '共 ' + visible + ' 篇内容';
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 140);
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"抖音极速版免费下载",
+      "url":"https://www.example.com/douyin-jisuban",
+      "inLanguage":"zh-CN",
+      "description":"抖音极速版免费下载官方安装指南，安卓iOS全支持，安装包体积小、运行流畅，看视频签到得金币。"
+    },
+    {
+      "@type":"SoftwareApplication",
+      "name":"抖音极速版",
+      "applicationCategory":"EntertainmentApplication",
+      "operatingSystem":"Android 6.0+, iOS 12.0+",
+      "offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"},
+      "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.7","ratingCount":"18620"},
+      "description":"轻量级短视频客户端，支持刷视频、点赞评论、签到与观看任务，适合入门机与存储紧张设备。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"下载安装需要付费或开通会员吗？","acceptedAnswer":{"@type":"Answer","text":"不需要，抖音极速版免费下载与日常使用均为免费，金币兑换规则以应用内公示为准。"}},
+        {"@type":"Question","name":"安卓手机提示解析包错误怎么办？","acceptedAnswer":{"@type":"Answer","text":"多为安装包未下载完整或系统版本过低，建议删除重下并确认存储空间，系统需 Android 6.0 以上。"}},
+        {"@type":"Question","name":"iPhone 在 App Store 搜不到怎么办？","acceptedAnswer":{"@type":"Answer","text":"检查 Apple ID 地区与系统版本，iOS 需 12.0 以上，可尝试完整输入应用名称检索。"}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
